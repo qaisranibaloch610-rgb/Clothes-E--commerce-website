@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="body" id="body">
+
+  <header>
+    <nav class="nav">
+      <ul>
+        <li class="logo">
+          <a href="#">Shopme</a>
+        </li>
+        <li class="category-cont">
+          <select name="Category" id="category" class="category" onclick="category()">
+            <option value="" disabled selected hidden>Category</option>
+          </select>
+        </li>
+
+
+        <li class="search-cont">
+          <div class="search">
+            <input type="search" placeholder="Search..." class="searchvalue" id="searchvalue">
+            <i class="fa-solid fa-magnifying-glass" oninput="searchprod()"></i>
+          </div>
+        </li>
+        <li class="nav-icons">
+          <button class="cartbtn" id="cartbtn" onclick="carttoggle()">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </button>
+          <button><i class="fa-solid fa-user"></i></button>
+        </li>
+        <li>
+          <button onclick="toggle()" class="toogle-btn" id="toogle-btn">
+            <i class="fa-solid fa-toggle-off toogle-icon"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+
+        <div id="cart" class="cart close-cart">
+  <div class="cart-head">
+    <h2>Cart</h2>
+    <button class="cart-btns" onclick="carttoggle()">
+      <i class="fa-solid fa-times"></i>
+    </button>
+  </div>
+
+  <div class="cart-body" id="cart-body"></div>
+
+  <div class="cart-footer" id="cart-footer">
+    <button class="cart-btns" id="Remove-all-btn">Remove all</button>
+    <button class="cart-btns">Check out</button>
+    <p id="total-price">Total: 0</p>
+  </div>
+</div>
+
+
+
+  <section class="card-container">
+
+    <div class="loader" id="loader"></div>
+
+  </section>
+
+
+
+
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
